@@ -1,0 +1,139 @@
+{
+  "system": {
+    "manufacturer": "HP",
+    "model": "HP EliteBook 840 G5",
+    "sku": "4AD23UC#ABA",
+    "totalMemory": 17015463936,
+    "uuid": "00000000-0000-0000-0000-000000000000",
+    "serial": "SAMPLE0001"
+  },
+  "bios": {
+    "vendor": "HP",
+    "version": "Q78 Ver. 01.31.00",
+    "firmwareType": 2
+  },
+  "board": {
+    "manufacturer": "HP",
+    "product": "83B2",
+    "serial": "SAMPLE0002"
+  },
+  "cpus": [
+    {
+      "name": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+      "manufacturer": "GenuineIntel",
+      "cores": 4,
+      "threads": 8,
+      "maxMHz": 1896
+    }
+  ],
+  "memSlots": 2,
+  "memory": [
+    {
+      "manufacturer": "Kingston",
+      "partNumber": "K821PJ-MIB          ",
+      "serial": "SAMPLE0100",
+      "capacity": 17179869184,
+      "speed": 2400,
+      "configuredSpeed": 2400,
+      "type": 26,
+      "formFactor": 12,
+      "locator": "Bottom-Slot 2(right)"
+    }
+  ],
+  "disks": [
+    {
+      "number": 0,
+      "model": "SAMSUNG MZVLB256HAHQ-000H1",
+      "friendlyName": "SAMSUNG MZVLB256HAHQ-000H1",
+      "serial": "SAMPLE0200",
+      "size": 256060514304,
+      "mediaType": "SSD",
+      "busType": "NVMe",
+      "health": "Healthy",
+      "nvme": {
+        "CriticalWarning": 0,
+        "PercentUsed": 11,
+        "PowerOnHours": 4416,
+        "MediaErrors": 0,
+        "UnsafeShutdowns": 117
+      },
+      "powerOnHours": null
+    }
+  ],
+  "batteries": [
+    {
+      "Maker": "Hewlett-Packard",
+      "Model": "Primary",
+      "Serial": "SAMPLE0300",
+      "Chemistry": "LIon",
+      "Design": 50012,
+      "Full": 33714,
+      "Cycles": 649
+    }
+  ],
+  "batteryCharge": 55,
+  "monitors": [
+    {
+      "manufacturer": "BOE",
+      "name": "",
+      "productCode": "072C",
+      "serial": "0",
+      "year": 2017,
+      "widthCm": 31,
+      "heightCm": 17,
+      "internal": true
+    }
+  ],
+  "video": [
+    {
+      "name": "Intel(R) UHD Graphics 620",
+      "vendor": "Intel Corporation",
+      "hres": 1920,
+      "vres": 1080
+    }
+  ],
+  "network": [
+    {
+      "name": "Wi-Fi",
+      "description": "Intel(R) Dual Band Wireless-AC 8265",
+      "speed": "585 Mbps",
+      "mediaType": "Native 802.11",
+      "mac": "00-00-00-00-00-00",
+      "status": "Up"
+    },
+    {
+      "name": "Ethernet",
+      "description": "Intel(R) Ethernet Connection (4) I219-LM",
+      "speed": "0 bps",
+      "mediaType": "802.3",
+      "mac": "00-00-00-00-00-01",
+      "status": "Disconnected"
+    }
+  ],
+  "bluetooth": [
+    {
+      "name": "Intel(R) Wireless Bluetooth(R)",
+      "status": "OK"
+    }
+  ],
+  "cameras": [
+    {
+      "name": "HP HD Camera",
+      "status": "OK"
+    }
+  ],
+  "audio": [
+    {
+      "name": "Conexant ISST Audio",
+      "maker": "Conexant",
+      "status": "OK"
+    },
+    {
+      "name": "Intel(R) Display Audio",
+      "maker": "Intel(R) Corporation",
+      "status": "OK"
+    }
+  ],
+  "isAdmin": false,
+  "warnings": []
+}
