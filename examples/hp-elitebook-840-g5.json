@@ -176,8 +176,8 @@
       "Info1": "",
       "Info2": "",
       "Info3": "",
-      "Tested": "Not Tested",
-      "TestComment": "Keyboard test skipped: no interactive terminal"
+      "Tested": "Working",
+      "TestComment": "All 8 requested keys typed correctly"
     }
   ]
 }
